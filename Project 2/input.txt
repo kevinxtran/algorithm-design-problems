@@ -1,0 +1,7 @@
+// Kevin Tran
+// Project 2
+// 11/08/2021
+// Adjusting Raw Data
+
+10
+4 2 0 3 6 4 5 2 7 1
